@@ -24,7 +24,7 @@ jobs:
           fetch-tags: true
 
       - name: Get version
-        uses: emptylight370/jq-action@v1
+        uses: emptylight370/jq-action@v2
         id: version
         with:
           data: plugin.json
